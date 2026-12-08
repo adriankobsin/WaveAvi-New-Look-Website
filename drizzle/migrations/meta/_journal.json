@@ -8,6 +8,13 @@
       "when": 1794638365601,
       "tag": "0000_project_enquiries",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796704307603,
+      "tag": "0001_tighten_enquiry_insert_policy",
+      "breakpoints": true
     }
   ]
 }
