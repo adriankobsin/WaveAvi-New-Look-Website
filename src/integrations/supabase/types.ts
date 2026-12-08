@@ -28,6 +28,7 @@ export type Database = {
           source_page: string | null
           timeframe: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -66,6 +67,7 @@ export type Database = {
           message: string
           severity: string
         }
+        ComputedFields: never
         Insert: {
           alert_type: string
           created_at?: string
@@ -103,6 +105,7 @@ export type Database = {
           sitemap_warnings: number
           snapshot_date: string
         }
+        ComputedFields: never
         Insert: {
           captured_at?: string
           clicks_7d?: number
